@@ -1,7 +1,7 @@
 Engineering Portfolio
 
 A collection of my electronics engineering projects, research, and internship experience.
-👉 View Full Interactive Portfolio on Notion https://app.notion.com/p/kristianmarklapasaran/43d062e61eb1819d8a32c77da4d250ea?v=43d062e61eb18002b3af000c0220b3af&source=copy_link
+👉 View Full Interactive Portfolio on Notion https://app.notion.com/p/kristianmarklapasaran/43d062e61eb1819d8a32c77da4d250ea
 
 What's Inside
 
