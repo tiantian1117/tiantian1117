@@ -1,8 +1,8 @@
 # ⚡ Engineering Portfolio
 
 > **From transistor-level schematic & layout to RF hardware and FPGA verification.**
-
-[![Open Notion Portfolio](https://shields.io)](https://notion.site)
+>
+> 👉 **[Launch Interactive Portfolio on Notion ↗](https://notion.site)**
 
 ---
 
@@ -19,9 +19,9 @@
 
 ### ⚙️ Core Toolchain
 
-![Cadence](https://shields.io)
-![Verilog](https://shields.io)
-![CST](https://shields.io)
-![Python](https://shields.io)
-![MATLAB](https://shields.io)
-![Arduino](https://shields.io)
+* 🔴 **Cadence Virtuoso** — Analog & Mixed-Signal IC Design
+* 🔵 **Verilog HDL** — Digital Logic & FPGA Verification
+* 🟠 **CST Studio** — RF & Antenna Simulation
+* 🐍 **Python** — Data Analysis & Automation
+* 📐 **MATLAB** — Signal Processing & Modeling
+* 🔌 **Arduino & ESP32** — Embedded Hardware Prototyping
