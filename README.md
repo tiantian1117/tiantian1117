@@ -2,7 +2,7 @@
 
 > **From transistor-level schematic & layout to RF hardware and FPGA verification.**
 
-[![Open Notion Portfolio](https://shields.io)](https://app.notion.com/p/kristianmarklapasaran/43d062e61eb1819d8a32c77da4d250ea)
+[![Open Notion Portfolio](https://shields.io)](https://notion.site)
 
 ---
 
